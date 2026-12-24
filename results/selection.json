@@ -1,0 +1,8 @@
+{
+  "selected_config": "medium_d02_weighted",
+  "final_seed": 42,
+  "checkpoint": "medium_d02_weighted_seed42.pt",
+  "best_epoch": 27,
+  "rule": "mean validation Macro-F1; lower mean validation loss; name",
+  "historical_primary_frozen": true
+}

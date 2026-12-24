@@ -1,0 +1,18 @@
+# CENG599 Q1 - METABRIC five-year survival classification
+# Original environment: Python 3.13.11, Windows, CPU (4 threads)
+# Install: python -m pip install -r requirements.txt
+# PyTorch version verified from the notebook's recorded execution.
+# Other package versions are not pinned because they are not printed in the notebook.
+# NumPy, pandas and scikit-learn versions are recorded in the run's config.json.
+
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+torch==2.13.0+cpu
+numpy
+pandas
+matplotlib
+scikit-learn
+joblib
+ipython
+ipykernel
+jupyter
